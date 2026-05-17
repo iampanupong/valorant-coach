@@ -25,3 +25,9 @@ build/
 
 # Test
 coverage/
+
+# Compiled output
+packages/shared/src/**/*.js
+packages/shared/src/**/*.js.map
+packages/shared/src/**/*.d.ts
+*.tsbuildinfo
